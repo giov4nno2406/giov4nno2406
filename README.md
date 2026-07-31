@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @R3V0lz
+- 👋 Hi, I’m Giovanno
 - 👀 I’m interested in Robotic & Programming
 - 🌱 I’m currently learning Website Development
 - 💞️ I’m looking to collaborate on a website development project
