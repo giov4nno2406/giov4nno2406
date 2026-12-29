@@ -1,10 +1,19 @@
-- 👋 Hi, I’m Giovanno
-- 👀 I’m interested in Robotic & Programming
-- 🌱 I’m currently learning Website Development
-- 💞️ I’m looking to collaborate on a website development project
-- 📫 How to reach me with my email: giov4nno2406@gmail.com
+# Hi, I'm Vanno 👋
 
-<!---
-R3V0lz/R3V0lz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a Computer Science + AI undergrad at HKUST who likes building software that feels good to use.
+
+I'm most interested in **software engineering**, **human-computer interaction** and **AI**, and I have a soft spot for making cool websites.
+
+🔍 **I'm looking for a software engineering internship for Summer 2027, preferably in Hong Kong.** If you think I'd be a good fit, I'd love to chat!
+
+### Tools I use
+
+- **Languages:** Python, C++, C, JavaScript, HTML/CSS
+- **Web:** Node.js, Express, Socket.IO, jQuery, EJS, REST APIs
+- **AI and data:** PyTorch, TensorFlow/Keras, scikit-learn, OpenCV, pandas, NumPy, Matplotlib
+- **Also worked with:** TypeScript, React, Next.js, Tailwind CSS, PHP, MIPS assembly, OpenAI API, Git
+
+### Say hi
+
+- Email: giov4nno2406@gmail.com
+- LinkedIn: [benedictgiovanno](https://www.linkedin.com/in/benedictgiovanno/)
